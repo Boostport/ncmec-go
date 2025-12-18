@@ -952,6 +952,11 @@
                     <xs:documentation>Person&apos;s age.</xs:documentation>
                 </xs:annotation>
             </xs:element>
+            <xs:element name="ageAssertionDiscrepancy" minOccurs="0" type="xs:boolean">
+                <xs:annotation>
+                    <xs:documentation>The asserted age for the Person conflicts with the reporter’s determination of the Person&apos;s age.</xs:documentation>
+                </xs:annotation>
+            </xs:element>
             <xs:element name="dateOfBirth" minOccurs="0" type="xs:date">
                 <xs:annotation>
                     <xs:documentation>Person&apos;s date of birth.</xs:documentation>
@@ -1286,6 +1291,11 @@
             <xs:element name="approximateAge" minOccurs="0" type="xs:int">
                 <xs:annotation>
                     <xs:documentation>Associated account person's approximate age.</xs:documentation>
+                </xs:annotation>
+            </xs:element>
+            <xs:element name="ageAssertionDiscrepancy" minOccurs="0" type="xs:boolean">
+                <xs:annotation>
+                    <xs:documentation>The asserted age for the associated account person conflicts with the reporter’s determination of the associated account person's age.</xs:documentation>
                 </xs:annotation>
             </xs:element>
             <xs:element name="dateOfBirth" minOccurs="0" type="xs:date">

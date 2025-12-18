@@ -412,6 +412,8 @@ type Person struct {
 	Address []Address `xml:"address,omitempty"`
 	// Person's age.
 	Age *int `xml:"age,omitempty"`
+	// The asserted age for the Person conflicts with the reporter’s determination of the Person's age.
+	AgeAssertionDiscrepancy *bool `xml:"ageAssertionDiscrepancy,omitempty"`
 	// Person's date of birth.
 	DateOfBirth *ncmec.Date `xml:"dateOfBirth,omitempty"`
 }
@@ -532,6 +534,8 @@ type AssociatedAccount struct {
 	LastName *string `xml:"lastName,omitempty"`
 	// Associated account person's approximate age.
 	ApproximateAge *int `xml:"approximateAge,omitempty"`
+	// The asserted age for the associated account person conflicts with the reporter’s determination of the associated account person's age.
+	AgeAssertionDiscrepancy *bool `xml:"ageAssertionDiscrepancy,omitempty"`
 	// Associated account person's date of birth.
 	DateOfBirth *ncmec.Date `xml:"dateOfBirth,omitempty"`
 	// Contact phone number (type and if verified).
