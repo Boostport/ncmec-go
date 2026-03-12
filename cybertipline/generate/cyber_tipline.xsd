@@ -122,6 +122,11 @@
                     <xs:documentation>Is the report associated with sadistic online exploitation?</xs:documentation>
                 </xs:annotation>
             </xs:element>
+            <xs:element name="informational" minOccurs="0" type="xs:boolean" fixed="true">
+                <xs:annotation>
+                    <xs:documentation>The report is associated with an incident that is informational in nature. Supplying a value will de-escalate the report.</xs:documentation>
+                </xs:annotation>
+            </xs:element>
         </xs:all>
     </xs:complexType>
 
