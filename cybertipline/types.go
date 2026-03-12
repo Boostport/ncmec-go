@@ -396,6 +396,8 @@ type ReportAnnotations struct {
 	Spam *bool `xml:"spam,omitempty"`
 	// Is the report associated with sadistic online exploitation?
 	SadisticOnlineExploitation *bool `xml:"sadisticOnlineExploitation,omitempty"`
+	// The report is associated with an incident that is informational in nature. Supplying a value will de-escalate the report.
+	Informational *bool `xml:"informational,omitempty"`
 }
 
 // A person record. Can be used to represent a reported person or user, victim, or reporting person.
