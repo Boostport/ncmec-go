@@ -127,6 +127,16 @@
                     <xs:documentation>The report is associated with an incident that is informational in nature. Supplying a value will de-escalate the report.</xs:documentation>
                 </xs:annotation>
             </xs:element>
+            <xs:element name="potentialAggravatingFactors" minOccurs="0" type="xs:boolean" fixed="true">
+                <xs:annotation>
+                    <xs:documentation>The report is associated with an incident that may have aggravating factors beyond what is indicated in the incident type.</xs:documentation>
+                </xs:annotation>
+            </xs:element>
+            <xs:element name="instrumentalUse" minOccurs="0" type="xs:boolean" fixed="true">
+                <xs:annotation>
+                    <xs:documentation>The report is associated with an incident where CSAM appears to have been used to facilitate another activity rather than representing apparent offender-driven sexual exploitation behavior.</xs:documentation>
+                </xs:annotation>
+            </xs:element>
         </xs:all>
     </xs:complexType>
 

@@ -398,6 +398,10 @@ type ReportAnnotations struct {
 	SadisticOnlineExploitation *bool `xml:"sadisticOnlineExploitation,omitempty"`
 	// The report is associated with an incident that is informational in nature. Supplying a value will de-escalate the report.
 	Informational *bool `xml:"informational,omitempty"`
+	// The report is associated with an incident that may have aggravating factors beyond what is indicated in the incident type.
+	PotentialAggravatingFactors *bool `xml:"potentialAggravatingFactors,omitempty"`
+	// The report is associated with an incident where CSAM appears to have been used to facilitate another activity rather than representing apparent offender-driven sexual exploitation behavior.
+	InstrumentalUse *bool `xml:"instrumentalUse,omitempty"`
 }
 
 // A person record. Can be used to represent a reported person or user, victim, or reporting person.
