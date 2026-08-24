@@ -16,6 +16,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
+        with:
+          allow-unsafe-pr-checkout: true
       - name: Set environment variables from .env
         uses: xom9ikk/dotenv@v2.4.0
       - uses: actions/setup-go@v7
