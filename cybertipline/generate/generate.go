@@ -1,6 +1,7 @@
 package main
 
 import (
+	"crypto/tls"
 	"fmt"
 	"go/format"
 	"io"
@@ -53,7 +54,13 @@ func main() {
 	} else {
 		log.Println("Downloading cyber_tipline.xsd...")
 
-		httpClient := &http.Client{}
+		httpClient := &http.Client{
+			Transport: &http.Transport{
+				TLSClientConfig: &tls.Config{
+					MaxVersion: tls.VersionTLS12, // TODO: remove this when the server is upgraded to support PQC properly
+				},
+			},
+		}
 		req, err := http.NewRequest("GET", "https://report.cybertip.org/ispws/xsd", nil)
 		if err != nil {
 			log.Fatalf("Error creating request to download cyber_tipline.xsd: %s", err)
