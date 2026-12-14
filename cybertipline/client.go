@@ -5,7 +5,6 @@ package cybertipline
 import (
 	"bytes"
 	"context"
-	"crypto/tls"
 	"encoding/xml"
 	"errors"
 	"fmt"
@@ -53,9 +52,6 @@ func NewClient(username string, password string, environment Environment, option
 	if client.httpClient == nil {
 		client.httpClient = &http.Client{
 			Transport: &http.Transport{
-				TLSClientConfig: &tls.Config{
-					MaxVersion: tls.VersionTLS12, // TODO: remove this when the server is upgraded to support PQC properly
-				},
 				Proxy: http.ProxyFromEnvironment,
 				DialContext: (&net.Dialer{
 					Timeout:   30 * time.Second,
